@@ -1,0 +1,73 @@
+CK3: 1.21.1.1, mod: 0.9.1
+
+Character started working as prostitute: 723
+- after_creation: 639
+- yearly_pulse: 49
+- decision: 2
+- interaction: 33
+Character stopped working as prostitute: 313
+- on_marriage: 5
+- on_concubinage: 3
+- on_join_court: 139
+- on_imprison: 7
+- on_title_gain: 5
+- on_slave_owner_removed: 1
+- yearly_pulse: 140
+- decision: 0
+- interaction: 13
+
+Character had sex with prostitute: 340
+Prostitute had sex with character: 217
+Prostitute got pregnant: 37
+Character learned a secret: 67
+
+Prostitute got STD: 106
+- lovers_pox: 79
+- great_pox: 15
+- early_great_pox: 12
+
+Stress Coping: Wanton Ways event fired: 34
+Stress Coping: The Price of Passion event fired: 0
+Stress Coping: Consequences event scheduled: 27
+Stress Coping: Consequences event fired: 21
+
+Improved Skills event fired: 481
+Rivals Slander You event fired: 463
+Priests Condemn You event fired: 339
+Got STD event fired: 58
+Client Tips High event fired: 633
+An Alluring Proposition setup event fired: 642
+An Alluring Proposition event fired: 493
+- option a: 213
+- option b: 198
+- option c: 82
+
+Earnings from Slave Prostitution event fired: 126
+
+Using cpr_rakish_brothel_night_effect: 279
+- from_stress_loss_decision: 34
+Using vanilla_rakish_brothel_night_effect: 114
+- from_stress_loss_decision: 7
+
+Creating prostitute: 639
+- spawn: 466
+- generic: 172
+- chariot_race_4030: 1
+- tour_travel_3007: 0
+- tour_travel_3140: 0
+Removing prostitute: 0
+- chariot_race_4030: 0
+Moving prostitute: 181
+
+Character can no longer work as prostitute: 241
+Character decided to start working as prostitute: 49
+Character decided to stop working as prostitute: 59
+Character was forced to start working as prostitute: 33
+Character was forced to stop working as prostitute: 13
+
+Moonlight as a Prostitute decision made: 2
+Stop Moonlighting as a Prostitute decision made: 0
+
+Start Prostitution interaction accepted: 33
+Stop Prostitution interaction accepted: 13
+
