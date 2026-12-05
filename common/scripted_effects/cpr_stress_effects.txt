@@ -8,7 +8,19 @@ cpr_rakish_brothel_night_effect = {
 		# Use simple tooltip to prevent errors
 		show_as_tooltip = {
 			custom_tooltip = stress_threshold.1011.rakish.tt
-			add_stress = major_stress_impact_loss
+			if = {
+				limit = { has_trait = lustful }
+				stress_and_fulfillment_impact = {
+					lustful = major_stress_impact_loss
+				}
+			}
+			else_if = {
+				limit = { has_trait = rakish }
+				stress_and_fulfillment_impact = {
+					rakish = major_stress_impact_loss
+				}
+			}
+			else = { add_stress = major_stress_impact_loss }
 		}
 
 		hidden_effect_new_object = {
@@ -78,7 +90,20 @@ cpr_rakish_brothel_night_prostitute_effect = {
 	}
 
 	# Lose stress
-	add_stress = major_stress_impact_loss
+	# Attribute the stress relief to the indulged trait for fulfillment; callers without either trait keep the plain relief
+	if = {
+		limit = { has_trait = lustful }
+		stress_and_fulfillment_impact = {
+			lustful = major_stress_impact_loss
+		}
+	}
+	else_if = {
+		limit = { has_trait = rakish }
+		stress_and_fulfillment_impact = {
+			rakish = major_stress_impact_loss
+		}
+	}
+	else = { add_stress = major_stress_impact_loss }
 }
 
 cpr_get_closest_land_province_effect = {

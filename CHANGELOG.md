@@ -1,5 +1,15 @@
 # Changelog
 
+## Version 0.9.1
+
+### Compatibility
+
+* Adapted to CK3 1.21.1.
+
+### Fixes
+
+* Visiting a brothel to relieve stress now counts towards the fulfillment of the lustful or rakish trait, as in vanilla.
+
 ## Version 0.9.0
 
 ### Compatibility

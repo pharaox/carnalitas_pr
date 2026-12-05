@@ -27,6 +27,11 @@
 
 ### Implicit
 
+* `common/scripted_effects/00_stress_effects.txt`
+  * `rakish_brothel_night_effect`
+    * => `common/scripted_effects/cpr_stress_effects.txt`
+      * `cpr_rakish_brothel_night_effect`
+      * `cpr_rakish_brothel_night_prostitute_effect`
 * `events/stress_events/stress_trait_coping_decisions_events.txt`
   * `stress_trait_coping_decisions.2001`
   * `stress_trait_coping_decisions.2002`
