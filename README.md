@@ -6,8 +6,6 @@ A comprehensive rework of the Carnalitas prostitution system aiming at improved 
 
 The latest version is compatible with CK3 1.21.x and Carnalitas 2.19. If you are still on CK3 1.20.x, download [version 0.8.0](https://github.com/pharaox/carnalitas_pr/releases/download/0.8.0/carnalitas_prostitution_reimagined-0.8.0.zip) instead, and use it with Carnalitas 2.18.
 
-**Check out my new mod [Pyrates](https://steamcommunity.com/sharedfiles/filedetails/?id=3797518189) - take landless adventure to the seas with new buildings, contracts, and events.**
-
 ## Overview
 
 [Carnalitas](https://www.loverslab.com/files/file/14207-carnalitas-unified-sex-mod-framework-for-ck3/) adds a prostitution system to CK3, enabling the player to play as a prostitute, or to force their slaves into prostitution. This is a great idea and the basics are certainly solid, but as with the slavery system, there are certain aspects that could be improved. In particular:
