@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 0.9.2
+
+### Fixes
+
+* The *Stress Coping: Consequences* event no longer shows a legitimacy loss for rulers who don't use legitimacy.
+
 ## Version 0.9.1
 
 ### Compatibility

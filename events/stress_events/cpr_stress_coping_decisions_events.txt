@@ -416,7 +416,10 @@ cpr_stress_trait_coping_decisions.2004 = {
 			}
 		}
 
-		add_legitimacy = major_legitimacy_loss
+		if = { # Not all rulers use legitimacy
+			limit = { has_legitimacy = yes }
+			add_legitimacy = major_legitimacy_loss
+		}
 
 		stress_and_fulfillment_impact = {
 			base = minor_stress_impact_gain
