@@ -322,6 +322,16 @@ cpr_stress_trait_coping_decisions.2004 = {
 			save_scope_as = prostitute
 		}
 
+		# Save the court to bring the mother and the child to
+		if = {
+			limit = { is_playable_character = yes }
+			save_scope_as = new_court_owner
+		}
+		else_if = { # Lost their titles since the event was scheduled
+			limit = { is_courtier = yes }
+			court_owner ?= { save_scope_as = new_court_owner }
+		}
+
 		# Save characters who might be annoyed at your claiming a bastard
 		every_spouse = { 
 			add_to_list = insulted_list
@@ -373,21 +383,23 @@ cpr_stress_trait_coping_decisions.2004 = {
 			set_house = root.house
 		}
 
-		if = {
-			limit = {
-				scope:prostitute = {
-					NOT = { is_courtier_of = root }
+		scope:new_court_owner ?= {
+			if = {
+				limit = {
+					scope:prostitute = {
+						NOT = { is_courtier_of = scope:new_court_owner }
+					}
 				}
+				add_courtier = scope:prostitute
 			}
-			add_courtier = scope:prostitute
-		}
-		if = {
-			limit = {
-				scope:baby = {
-					NOT = { is_courtier_of = root }
+			if = {
+				limit = {
+					scope:baby = {
+						NOT = { is_courtier_of = scope:new_court_owner }
+					}
 				}
+				add_courtier = scope:baby
 			}
-			add_courtier = scope:baby
 		}
 
 		every_in_list = {
@@ -436,21 +448,23 @@ cpr_stress_trait_coping_decisions.2004 = {
 
 		add_piety = minor_piety_gain
 
-		if = {
-			limit = {
-				scope:prostitute = {
-					NOT = { is_courtier_of = root }
+		scope:new_court_owner ?= {
+			if = {
+				limit = {
+					scope:prostitute = {
+						NOT = { is_courtier_of = scope:new_court_owner }
+					}
 				}
+				add_courtier = scope:prostitute
 			}
-			add_courtier = scope:prostitute
-		}
-		if = {
-			limit = {
-				scope:baby = {
-					NOT = { is_courtier_of = root }
+			if = {
+				limit = {
+					scope:baby = {
+						NOT = { is_courtier_of = scope:new_court_owner }
+					}
 				}
+				add_courtier = scope:baby
 			}
-			add_courtier = scope:baby
 		}
 
 		every_in_list = {

@@ -13,6 +13,7 @@
 ### Fixes
 
 * The *Stress Coping: Consequences* event no longer shows a legitimacy loss for rulers who don't use legitimacy.
+* The *Stress Coping: Consequences* event now brings the mother and the child to your liege's court if you have lost your titles, instead of leaving them where they are.
 
 ## Version 0.9.1
 
